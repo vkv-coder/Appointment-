@@ -1,6 +1,6 @@
 {
-  "name": "Doshi Dental Clinics",
-  "short_name": "Doshi Dental",
+  "name": "Appointments",
+  "short_name": "Appointments",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#FAF7F2",

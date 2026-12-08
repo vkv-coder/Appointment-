@@ -1,8 +1,8 @@
 // ==========================================
-// APPOINTMENT- (Doshi Dental Clinics) - Service Worker
+// APPOINTMENT- - Service Worker
 // ==========================================
 
-const CACHE_NAME = 'appointment-v1';
+const CACHE_NAME = 'appointment-v2';
 const ASSETS = [
   '/',
   '/index.html',
